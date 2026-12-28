@@ -1,0 +1,22 @@
+﻿SPOLSZCZENIE - WEREWOLF: THE APOCALYPSE - PURGATORY (WERSJA TESTOWA)
+==================================================================
+
+INSTALACJA
+1. Rozpakuj CAŁE archiwum ZIP.
+2. Uruchom "Zainstaluj spolszczenie.exe" i poczekaj na napis GOTOWE.
+3. Uruchom grę - teksty są po polsku (gra nie ma wyboru języka).
+
+Instalator sam znajdzie grę. Jeśli nie znajdzie, przeciągnij do jego okna plik
+"Purgatory.exe".
+
+Windows pokazuje "System Windows ochronił ten komputer"?
+Kliknij "Więcej informacji", potem "Uruchom mimo to".
+
+ODINSTALOWANIE: "Odinstaluj spolszczenie.bat".
+Po aktualizacji gry lub weryfikacji plików w Steamie uruchom instalator ponownie.
+
+To wersja testowa. Błędy zgłaszaj z plikiem "instalator-log.txt"
+i, jeśli możesz, zrzutem ekranu:
+https://github.com/spolszczenia-gier/werewolf-purgatory/issues
+
+Nieoficjalne tłumaczenie fanowskie. Wymaga legalnej kopii gry.

@@ -1,0 +1,9 @@
+﻿LICENCJE KOMPONENTÓW ZAWARTYCH W PACZCE
+
+Tekst tłumaczenia: CC BY-NC-SA 4.0.
+Instalator: licencja MIT
+AssetsTools.NET i classdata.tpk (nesrak1, UABEA) - MIT
+Mono.Cecil (Jb Evain) - MIT
+.NET Runtime (Microsoft) - MIT, wbudowany w plik instalatora.
+
+"Werewolf: The Apocalypse" i powiązane znaki należą do Paradox Interactive AB.
