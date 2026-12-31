@@ -37,7 +37,7 @@ def main():
             if p.is_file():
                 zf.write(p, p.relative_to(dist).as_posix())
     h = hashlib.sha256(z.read_bytes()).hexdigest()
-    (dist / "SHA256SUMS.txt").write_text(f"{h}  {z.name}\n", encoding="utf-8")
+    (dist / "SHA256SUMS.txt").write_text(f"{h}  {z.name}\n", encoding="utf-8", newline="\n")
     print(z.name, f"{z.stat().st_size/1048576:.1f} MB", h)
 
 
